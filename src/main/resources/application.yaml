@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: idp-integration
+#  security:
+#    saml2:
+#      relyingparty:
+#        registration:
+#          keycloak:
+#            entity-id: https://valura-auth.merc.org.in/realms/spring-saml-idp
+#            verification:
+#              credentials:
+#                - certificate-location: "classpath:certs/keycloak.crt"
+#              singlesignon.url: https://valura-auth.merc.org.in/realms/spring-saml-idp/protocol/saml
+#              singlesignon.sign-request: false
